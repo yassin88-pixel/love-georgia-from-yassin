@@ -62,4 +62,5 @@ def home():
         </html>
         """
 
-app.run(host="127.0.0.1", port=5000)
+if __name__ == "__main__":
+    app.run(host="0.0.0.0", port=int(__import__("os").environ.get("PORT", 10000))) 
